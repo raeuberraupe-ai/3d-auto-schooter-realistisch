@@ -1,0 +1,13 @@
+{
+  "name": "3d-auto-schooter-realistisch",
+  "version": "1.0.0",
+  "private": true,
+  "description": "3D Online Auto-Shooter mit Xcoins",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
